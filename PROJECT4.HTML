@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Project 4 - Login Attempt System</title>
+</head>
+<body>
+
+<h2>Login Attempt System</h2>
+
+<script>
+
+let correctUsername = "admin";
+let correctPassword = "12345";
+
+for (let i = 1; i <= 3; i++) {
+
+    let username = prompt("Enter Username");
+    let password = prompt("Enter Password");
+
+    if (username === correctUsername && password === correctPassword) {
+        alert("Login Successful");
+        break;
+    } else {
+        if (i === 3) {
+            alert("Account Locked");
+        } else {
+            alert("Invalid Username or Password");
+            alert("Attempts Left: " + (3 - i));
+        }
+    }
+}
+
+</script>
+
+</body>
+</html>
